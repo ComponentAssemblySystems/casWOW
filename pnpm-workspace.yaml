@@ -5,6 +5,8 @@ allowBuilds:
 permissions:
   '@componentassemblysystems/caswow.library@git+https://github.com/ComponentAssemblySystems/caswow.library.git#47f37b471a996506c4ed69952de493427dc944cc':
     skills: true
+  '@componentassemblysystems/caswow.library@git+https://github.com/ComponentAssemblySystems/caswow.library.git#517f306c3a261bfe749e2c8914e43503abbfdaa3':
+    build: true
 skills:
   dirs:
     - .agent/skills
